@@ -1,0 +1,64 @@
+{
+  "model": "/home/varshini/Downloads/245_pbl/dopant_diffusion_v1/ml_results/final_multiprofile_model_v2/final_dopant_profile_model.keras",
+  "n_profiles": 192,
+  "n_points": 3840,
+  "overall": {
+    "mae": 1.9802405769945082,
+    "rmse": 3.7194812635012657,
+    "r2": -1.0017434957404272,
+    "n": 3840
+  },
+  "sigma_in_training_range": {
+    "mae": 2.193202582232586,
+    "rmse": 4.0171207027246325,
+    "r2": -1.2003667310052166,
+    "n": 2440,
+    "n_profiles": 122,
+    "n_points": 2440
+  },
+  "sigma_outside_training_range": {
+    "mae": 1.6090782250081441,
+    "rmse": 3.1338845831594644,
+    "r2": -0.5908135386893278,
+    "n": 1400,
+    "n_profiles": 70,
+    "n_points": 1400
+  },
+  "all_features_in_training_range": {
+    "mae": 2.193202582232586,
+    "rmse": 4.0171207027246325,
+    "r2": -1.2003667310052166,
+    "n": 2440,
+    "n_profiles": 122,
+    "n_points": 2440
+  },
+  "selected_dopant_onehot_order": [
+    "B",
+    "P",
+    "As",
+    "Sb"
+  ],
+  "self_check_mean_abs_error": 2.718801624206061e-05,
+  "training_ranges": {
+    "dose_cm2": [
+      10000000000000.0,
+      5000000000000000.0
+    ],
+    "Rp_um": [
+      0.03,
+      0.25
+    ],
+    "sigma_um": [
+      0.006,
+      0.0875
+    ],
+    "temperature_C": [
+      700.0,
+      1200.0
+    ],
+    "time_s": [
+      60.0,
+      28800.0
+    ]
+  }
+}
